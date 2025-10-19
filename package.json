@@ -1,0 +1,20 @@
+{
+  "name": "currency-rate-fetcher",
+  "version": "0.1.0",
+  "description": "Fetch currency rates from ECB, FloatRates, or Open Exchange Rates",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "keywords": [
+    "currency",
+    "exchange-rates",
+    "ecb",
+    "floatrates",
+    "openexchangerates",
+    "fx"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "xml-js": "^1.6.11"
+  }
+}
